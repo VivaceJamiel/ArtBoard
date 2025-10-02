@@ -1,0 +1,3 @@
+# Redirect rules for Cloudflare Pages
+# Handle SPA routing if needed in the future
+/*    /index.html   200

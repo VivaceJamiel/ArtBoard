@@ -1,0 +1,16 @@
+# Cloudflare Pages configuration
+name = "art-board"
+compatibility_date = "2024-01-01"
+
+[env.production]
+# Production environment settings
+name = "art-board"
+
+# Pages configuration
+[pages]
+# Build settings for Cloudflare Pages
+build = { command = "", destination = "" }
+
+# Custom domain settings (uncomment and configure when ready)
+# [pages.custom_domains]
+# domain = "yourdomain.com"
