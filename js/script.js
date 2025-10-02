@@ -252,7 +252,6 @@ class ArtBoard {
 
     renderGallery() {
         const gallery = document.getElementById('gallery');
-        const emptyState = document.getElementById('emptyState');
         const searchInput = document.getElementById('searchInput');
         const sortSelect = document.getElementById('sortSelect');
 

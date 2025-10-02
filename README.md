@@ -22,7 +22,7 @@ A simple, modern web application for tracking your artistic progress. Upload and
 2. **Go to Cloudflare Dashboard** → **Pages** → **Create a project**
 3. **Connect to Git** and select your forked repository
 4. **Configure build settings**:
-   - Build command: (leave empty)
+   - Build command: `npm run build`
    - Build output directory: (leave empty)
    - Root directory: (leave empty)
 5. **Deploy** - Your site will be live at `https://your-project-name.pages.dev`
@@ -39,8 +39,13 @@ A simple, modern web application for tracking your artistic progress. Upload and
 ### Option 3: Run Locally
 
 1. Clone or download this repository
-2. Open `index.html` in your web browser
-3. Start uploading your artwork!
+2. Run `npm run build` to build the project
+3. Open `index.html` in your web browser
+4. Start uploading your artwork!
+
+### Development
+
+For development and customization, see [DEVELOPMENT.md](DEVELOPMENT.md) for detailed instructions.
 
 ## How to Use
 
@@ -61,10 +66,10 @@ A simple, modern web application for tracking your artistic progress. Upload and
 ## Data Storage
 
 Your images and metadata are stored locally in your browser using localStorage. This means:
-- ✅ No server required
-- ✅ Works offline
-- ✅ Your data stays private
-- ⚠️ Data is tied to your browser/device
+- ✅ **No server required** - Everything runs client-side
+- ✅ **Works offline** - No internet needed after initial load
+- ✅ **Your data stays private** - Never leaves your device
+- ⚠️ **Data is tied to your browser/device** - Use export/import to backup
 
 ## Backup & Restore
 

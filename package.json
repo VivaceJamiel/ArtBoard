@@ -1,0 +1,28 @@
+{
+  "name": "art-board",
+  "version": "1.0.0",
+  "description": "A simple, modern web application for tracking your artistic progress",
+  "main": "index.html",
+  "scripts": {
+    "build": "node build.js",
+    "dev": "node build.js && python -m http.server 8000",
+    "deploy": "npm run build && echo 'Ready for Cloudflare Pages deployment'"
+  },
+  "keywords": [
+    "art",
+    "portfolio",
+    "progress-tracking",
+    "artist",
+    "gallery",
+    "creative"
+  ],
+  "author": "Art Board",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/ArtBoard.git"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

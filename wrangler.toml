@@ -9,8 +9,11 @@ name = "art-board"
 # Pages configuration
 [pages]
 # Build settings for Cloudflare Pages
-build = { command = "", destination = "" }
+build = { command = "npm run build", destination = "" }
 
 # Custom domain settings (uncomment and configure when ready)
 # [pages.custom_domains]
 # domain = "yourdomain.com"
+# 
+# To add your custom domain, uncomment the lines above and replace "yourdomain.com" 
+# with your actual domain name. Then run: wrangler pages domain add yourdomain.com
